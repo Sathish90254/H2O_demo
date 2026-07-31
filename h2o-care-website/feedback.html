@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read customer experiences and share feedback for H2O Care Technologies.">
+  <title>Customer Reviews | H2O Care Technologies</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="feedback">
+  <div id="siteHeader"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Reviews</span></div>
+        <h1>Customer stories that keep us improving</h1>
+        <p>Reviews move horizontally like a steady stream and pause when you hover, giving visitors time to read each service experience.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Recent Feedback</span>
+          <h2>Trusted across homes and businesses</h2>
+          <p>These are demo reviews created for the website concept. Replace them with verified customer reviews before public launch.</p>
+        </div>
+      </div>
+      <div class="marquee-shell" aria-label="Customer review carousel">
+        <div class="marquee-track" id="reviewMarqueeTrack"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-grid">
+        <div class="reveal">
+          <span class="eyebrow">Share Your Experience</span>
+          <h2>Had a great experience with us?</h2>
+          <p class="lead">We'd love to hear from you — share your feedback after your next service.</p>
+          <p>Feedback helps future customers understand the service and helps the H2O Care team maintain consistent quality.</p>
+        </div>
+        <div class="info-panel reveal">
+          <h3>Your review can mention</h3>
+          <ul class="check-list">
+            <li>Technician punctuality and communication</li>
+            <li>Quality of diagnosis and workmanship</li>
+            <li>Water quality or system performance after service</li>
+            <li>Overall booking and support experience</li>
+          </ul>
+          <button class="btn btn-primary" type="button" data-modal-open="feedbackModal">Share Your Feedback</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="feedbackModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close feedback form">×</button>
+      <form class="modal-body" id="feedbackForm">
+        <span class="eyebrow">Customer Feedback</span>
+        <h2 id="feedbackTitle">Tell us about your service</h2>
+        <div class="form-grid">
+          <div class="form-group"><label for="feedbackName">Full Name <span class="required">*</span></label><input id="feedbackName" name="fullName" type="text" required></div>
+          <div class="form-group"><label for="feedbackLocation">Location <span class="required">*</span></label><input id="feedbackLocation" name="location" type="text" required></div>
+          <div class="form-group full"><label for="feedbackService">Service <span class="required">*</span></label><select id="feedbackService" name="service" required></select></div>
+          <div class="form-group full"><label>Rating <span class="required">*</span></label><div class="star-input" role="group" aria-label="Choose rating"><button type="button" aria-label="1 star">★</button><button type="button" aria-label="2 stars">★</button><button type="button" aria-label="3 stars">★</button><button type="button" aria-label="4 stars">★</button><button type="button" aria-label="5 stars">★</button></div><input id="feedbackRating" name="rating" type="hidden"></div>
+          <div class="form-group full"><label for="feedbackMessage">Your Feedback <span class="required">*</span></label><textarea id="feedbackMessage" name="message" required placeholder="What went well? How is the system performing now?"></textarea></div>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Submit Feedback</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="siteFooter"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/feedback.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View domestic, commercial and industrial water-treatment work by H2O Care Technologies.">
+  <title>Project Gallery | H2O Care Technologies</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="gallery">
+  <div id="siteHeader"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Gallery</span></div>
+        <h1>Our work in water engineering</h1>
+        <p>Explore domestic installations, commercial systems, industrial treatment applications, wastewater projects, maintenance and pipeline work by category.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Project Gallery</span>
+          <h2>Every image is matched to the service category</h2>
+          <p>This demo combines selected water-treatment stock photography with custom equipment illustrations. Replace illustration entries with approved client project photos before launch.</p>
+        </div>
+        <div class="filter-chips" id="galleryFilters" aria-label="Gallery categories"></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+    <section class="section-sm">
+      <div class="container cta-band reveal">
+        <div class="cta-inner">
+          <div><span class="eyebrow" style="color: white;">Planning a project?</span><h2>Let us understand your water requirement.</h2><p>Share your site, capacity, water source and treatment goal for a technical discussion.</p></div>
+          <div class="cta-actions"><a class="btn btn-secondary" href="book-service.html">Book a Site Visit</a><a class="btn btn-outline-light" href="contact.html">Contact Us</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="galleryLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-dialog lightbox-dialog">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close image">×</button>
+      <img src="assets/images/industrial-ro.jpg" alt="">
+      <div class="modal-body">
+        <span class="eyebrow" data-lightbox-category>Category</span>
+        <h2 id="lightboxTitle" data-lightbox-title>Project</h2>
+        <p data-lightbox-caption></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="siteFooter"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

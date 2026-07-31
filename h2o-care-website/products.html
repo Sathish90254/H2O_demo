@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse RO purifiers, membranes, filters, pumps, chemicals, testing supplies and water-treatment equipment from H2O Care Technologies.">
+  <title>RO Purifiers & Genuine Spares | H2O Care Technologies</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="products">
+  <div id="siteHeader"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Products</span></div>
+        <span class="kicker">Shop Premium</span>
+        <h1>RO Purifiers & Genuine Spare Parts</h1>
+        <p>Browse by category and send an enquiry for the right model, specification and compatibility. Prices are intentionally not displayed because requirements vary by water quality and capacity.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="section-heading compact-heading">
+            <span class="eyebrow">Product Catalogue</span>
+            <h2>Choose by product category</h2>
+          </div>
+          <label class="search-box"><span class="sr-only">Search products</span><input id="productSearch" type="search" placeholder="Search purifier, membrane, pump..."></label>
+        </div>
+        <div class="filter-chips" id="productFilters" aria-label="Product categories"></div>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-sm section-green">
+      <div class="container split-grid">
+        <div>
+          <span class="eyebrow">Why enquiry-based?</span>
+          <h2>The correct product depends on your water and system</h2>
+          <p>Before recommending a purifier, membrane, pump or chemical, the team may need the water source, TDS, capacity, existing model and application details.</p>
+        </div>
+        <div class="info-panel">
+          <ul class="check-list">
+            <li>Compatibility is checked before spare-part supply.</li>
+            <li>Commercial capacities are selected from actual demand.</li>
+            <li>Chemicals are matched to the treatment application.</li>
+            <li>Installation support can be included where required.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="enquiryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="enquiryTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close enquiry">×</button>
+      <div class="product-modal-header">
+        <img data-product-image src="assets/images/domestic-ro.jpg" alt="">
+        <div><span class="eyebrow">Product Enquiry</span><h2 id="enquiryTitle" data-product-title>Selected Product</h2><p>Share your details and the team will confirm the correct specification.</p></div>
+      </div>
+      <form class="modal-body" id="enquiryForm">
+        <input type="hidden" name="productId">
+        <input type="hidden" name="productName">
+        <div class="form-grid">
+          <div class="form-group"><label for="enquiryName">Full Name <span class="required">*</span></label><input id="enquiryName" name="fullName" type="text" required></div>
+          <div class="form-group"><label for="enquiryPhone">Phone Number <span class="required">*</span></label><input id="enquiryPhone" name="phone" type="tel" pattern="[0-9+() -]{10,18}" required></div>
+          <div class="form-group full"><label for="enquiryEmail">Email <span class="required">*</span></label><input id="enquiryEmail" name="email" type="email" required></div>
+          <div class="form-group full"><label for="enquiryAddress">Address <span class="required">*</span></label><textarea id="enquiryAddress" name="address" required></textarea></div>
+          <div class="form-group full"><label for="enquiryInfo">Additional Information</label><textarea id="enquiryInfo" name="additionalInfo" placeholder="Water source, existing model, required capacity or preferred use."></textarea></div>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Submit Enquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="siteFooter"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>

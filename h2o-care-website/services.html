@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore domestic, commercial and industrial water-treatment services from H2O Care Technologies.">
+  <title>Water Treatment Services | H2O Care Technologies</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="services">
+  <div id="siteHeader"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Services</span></div>
+        <h1>Water services for every scale</h1>
+        <p>Search and filter domestic purifier service, commercial systems, industrial RO, ETP, STP, DM, softener, chemicals, laboratory supplies, AMC and pipeline work.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="section-heading compact-heading">
+            <span class="eyebrow">Service Catalogue</span>
+            <h2>Choose by requirement</h2>
+          </div>
+          <label class="search-box"><span class="sr-only">Search services</span><input id="serviceSearch" type="search" placeholder="Search RO, STP, softener, AMC..."></label>
+        </div>
+        <div class="filter-chips" id="serviceFilters" aria-label="Service categories"></div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="serviceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close service details">×</button>
+      <img class="modal-media" data-service-image src="assets/images/domestic-ro.jpg" alt="">
+      <div class="modal-body">
+        <span class="eyebrow" data-service-category>Service</span>
+        <h2 id="serviceModalTitle" data-service-title>Service Details</h2>
+        <p data-service-description></p>
+        <ul class="modal-feature-list" data-service-features></ul>
+        <a class="btn btn-primary" data-service-book href="book-service.html">Book This Service</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="siteFooter"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/services.js"></script>
+</body>
+</html>

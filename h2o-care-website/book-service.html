@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a domestic, commercial or industrial water-treatment service with H2O Care Technologies.">
+  <title>Book a Service | H2O Care Technologies</title>
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="booking">
+  <div id="siteHeader"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Book a Service</span></div>
+        <h1>Book a technician in three simple steps</h1>
+        <p>Select your service, choose a preferred visit slot and share your contact details. The H2O Care team will call to confirm the booking.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container booking-shell">
+        <aside class="booking-progress" aria-label="Booking progress">
+          <div class="booking-progress-item active"><span>1</span><div><strong>Service</strong><small>Choose requirement</small></div></div>
+          <div class="booking-progress-item"><span>2</span><div><strong>Schedule</strong><small>Select visit slot</small></div></div>
+          <div class="booking-progress-item"><span>3</span><div><strong>Your Details</strong><small>Confirm booking</small></div></div>
+        </aside>
+
+        <form class="form-card" id="bookingForm">
+          <section class="booking-step active" data-booking-step="1">
+            <span class="eyebrow">Step 1 of 3</span>
+            <h2>Which service do you need?</h2>
+            <p>Choose the closest option. The team can correct the category after speaking with you.</p>
+            <div class="form-grid">
+              <div class="form-group full">
+                <label for="serviceType">Service Type <span class="required">*</span></label>
+                <select id="serviceType" name="serviceType" required></select>
+              </div>
+              <div class="form-group full">
+                <label for="bookingType">Booking Type <span class="required">*</span></label>
+                <select id="bookingType" name="bookingType" required>
+                  <option value="">Select booking type</option>
+                  <option>Standard Booking</option>
+                  <option>Emergency Service</option>
+                  <option>Free Water Testing</option>
+                  <option>AMC Renewal</option>
+                </select>
+              </div>
+            </div>
+            <div class="booking-actions booking-actions-end"><span></span><button class="btn btn-primary" type="button" data-next-step>Next: Schedule</button></div>
+          </section>
+
+          <section class="booking-step" data-booking-step="2">
+            <span class="eyebrow">Step 2 of 3</span>
+            <h2>When should we visit?</h2>
+            <p>Select your preferred date and time. The final slot is confirmed by phone.</p>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="preferredDate">Preferred Date <span class="required">*</span></label>
+                <input id="preferredDate" name="preferredDate" type="date" required>
+              </div>
+              <div class="form-group">
+                <label for="preferredTime">Preferred Time <span class="required">*</span></label>
+                <select id="preferredTime" name="preferredTime" required>
+                  <option value="">Select time slot</option>
+                  <option>9:00 AM – 11:00 AM</option>
+                  <option>11:00 AM – 1:00 PM</option>
+                  <option>2:00 PM – 4:00 PM</option>
+                  <option>4:00 PM – 6:00 PM</option>
+                  <option>6:00 PM – 8:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="booking-actions"><button class="btn btn-outline" type="button" data-prev-step>Back</button><button class="btn btn-primary" type="button" data-next-step>Next: Your Details</button></div>
+          </section>
+
+          <section class="booking-step" data-booking-step="3">
+            <span class="eyebrow">Step 3 of 3</span>
+            <h2>Your contact details</h2>
+            <p>These details are used only to confirm and manage the service request.</p>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="bookingName">Full Name <span class="required">*</span></label>
+                <input id="bookingName" name="fullName" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="bookingPhone">Phone Number <span class="required">*</span></label>
+                <input id="bookingPhone" name="phone" type="tel" autocomplete="tel" pattern="[0-9+() -]{10,18}" required>
+              </div>
+              <div class="form-group full">
+                <label for="bookingEmail">Email Address <span class="required">*</span></label>
+                <input id="bookingEmail" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-group full">
+                <label for="bookingAddress">Full Address <span class="required">*</span></label>
+                <textarea id="bookingAddress" name="address" autocomplete="street-address" required></textarea>
+              </div>
+              <div class="form-group full">
+                <label for="bookingNotes">Additional Notes</label>
+                <textarea id="bookingNotes" name="notes" placeholder="Describe the issue, water source, plant capacity or any access instructions."></textarea>
+              </div>
+            </div>
+            <div class="booking-summary" id="bookingSummary"></div>
+            <div class="booking-actions"><button class="btn btn-outline" type="button" data-prev-step>Back</button><button class="btn btn-secondary" type="submit">Confirm Booking</button></div>
+          </section>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="bookingSuccessModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bookingSuccessTitle">
+    <div class="modal-dialog success-modal">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close confirmation">×</button>
+      <div class="modal-body">
+        <div class="success-icon">✓</div>
+        <h2 id="bookingSuccessTitle">Booking request received</h2>
+        <p>Your demo booking reference is <strong data-booking-id></strong>. The team will call from <strong data-booking-phone></strong> to confirm availability.</p>
+        <a class="btn btn-primary" href="index.html">Return Home</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="siteFooter"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+</body>
+</html>
